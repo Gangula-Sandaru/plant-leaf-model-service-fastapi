@@ -1,13 +1,6 @@
 from fastapi import FastAPI
 
-app = FastAPI()
+from app.api.routes import router
 
-
-@app.get("/")
-async def root():
-    return {"message": "Hello World"}
-
-
-@app.get("/hello/{name}")
-async def say_hello(name: str):
-    return {"message": f"Hello {name}"}
+app = FastAPI(title="Plant leaf model service")
+app.include_router(router)
