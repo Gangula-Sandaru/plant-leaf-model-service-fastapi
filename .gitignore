@@ -18,6 +18,6 @@ build/
 
 
 # saved_models
-saved_models/training_model.h5
+#saved_models/training_model.h5
 saved_models/training_model.keras
 
