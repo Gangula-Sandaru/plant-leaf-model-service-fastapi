@@ -1,13 +1,14 @@
 # app/schemas/leaf_schema.py
 
 from pydantic import BaseModel
-from typing import List
+from typing import List, Optional
 
 
 class PredictionItem(BaseModel):
-    species: str
-    confidence: float
-    recommendation: str
+    species: Optional[str] = None
+    confidence: Optional[float] = None
+    recommendation: Optional[str] = None
+    predict: bool
 
 
 class PredictionResponse(BaseModel):
