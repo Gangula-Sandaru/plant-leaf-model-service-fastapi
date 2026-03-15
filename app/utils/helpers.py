@@ -1,64 +1,32 @@
 # app/utils/helpers.py
 
 class_names = [
-    'Apple___Apple_scab', 'Apple___Black_rot', 'Apple___Cedar_apple_rust', 'Apple___healthy',
-    'Blueberry___healthy',
-    'Cherry_(including_sour)___Powdery_mildew', 'Cherry_(including_sour)___healthy',
-    'Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot', 'Corn_(maize)___Common_rust_',
-    'Corn_(maize)___Northern_Leaf_Blight', 'Corn_(maize)___healthy',
-    'Grape___Black_rot', 'Grape___Esca_(Black_Measles)', 'Grape___Leaf_blight_(Isariopsis_Leaf_Spot)',
-    'Grape___healthy',
-    'Orange___Haunglongbing_(Citrus_greening)',
-    'Peach___Bacterial_spot', 'Peach___healthy',
-    'Pepper,_bell___Bacterial_spot', 'Pepper,_bell___healthy',
-    'Potato___Early_blight', 'Potato___Late_blight', 'Potato___healthy',
-    'Raspberry___healthy',
-    'Soybean___healthy',
-    'Squash___Powdery_mildew',
-    'Strawberry___Leaf_scorch', 'Strawberry___healthy',
-    'Tomato___Bacterial_spot', 'Tomato___Early_blight', 'Tomato___Late_blight', 'Tomato___Leaf_Mold',
-    'Tomato___Septoria_leaf_spot', 'Tomato___Spider_mites Two-spotted_spider_mite', 'Tomato___Target_Spot',
-    'Tomato___Tomato_Yellow_Leaf_Curl_Virus', 'Tomato___Tomato_mosaic_virus', 'Tomato___healthy'
+    'Bacterial Leaf Blight',
+    'Brown Spot',
+    'Healthy Rice Leaf',
+    'Leaf Blast',
+    'Leaf scald',
+    'Narrow Brown Leaf Spot',
+    'Rice Hispa',
+    'Sheath Blight'
+
 ]
 
-# Recommendations dictionary
 recommendations = {
-    "Apple___Apple_scab": "Remove infected leaves, avoid overhead watering, prune for airflow, apply fungicides like mancozeb or captan.",
-    "Apple___Black_rot": "Remove infected fruits and branches, prune 6–8 inches below infection, apply fungicides like myclobutanil or captan.",
-    "Apple___Cedar_apple_rust": "Remove nearby cedar/juniper trees, apply myclobutanil or tebuconazole, improve air circulation, plant resistant varieties.",
-    "Apple___healthy": "Tree is healthy. Continue regular watering, pruning, and balanced fertilizing.",
-    "Blueberry___healthy": "Plant is healthy. Maintain soil pH 4.5–5.5, mulch with pine bark, avoid overwatering.",
-    "Cherry_(including_sour)___Powdery_mildew": "Increase sunlight and airflow, avoid excess nitrogen, apply sulfur, potassium bicarbonate, or triflumizole.",
-    "Cherry_(including_sour)___healthy": "Tree is healthy. Keep soil moist, use organic mulch, and maintain pruning.",
-    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": "Rotate crops, use resistant hybrids, apply strobilurin or triazole fungicides, avoid dense planting.",
-    "Corn_(maize)___Common_rust_": "Use resistant varieties, apply early-season fungicide like tebuconazole, improve field airflow.",
-    "Corn_(maize)___Northern_Leaf_Blight": "Remove old crop debris, rotate crops, apply fungicides, plant resistant varieties.",
-    "Corn_(maize)___healthy": "Crop is healthy. Maintain soil fertility and proper spacing.",
-    "Grape___Black_rot": "Remove mummified fruit, prune infected leaves, use captan or myclobutanil sprays.",
-    "Grape___Esca_(Black_Measles)": "Remove infected wood, reduce water stress, avoid injuries to vines.",
-    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": "Prune infected leaves, apply copper-based fungicides, improve ventilation.",
-    "Grape___healthy": "Vine is healthy. Maintain trellis airflow and regular pruning.",
-    "Orange___Haunglongbing_(Citrus_greening)": "Remove infected trees, control psyllid insects, apply micronutrient sprays, plant certified disease-free seedlings.",
-    "Peach___Bacterial_spot": "Remove infected leaves, avoid overhead watering, apply copper sprays, plant resistant varieties.",
-    "Peach___healthy": "Tree is healthy. Maintain proper watering and seasonal pruning.",
-    "Pepper,_bell___Bacterial_spot": "Use disease-free seeds, avoid wet leaves, apply copper-based fungicides, rotate crops.",
-    "Pepper,_bell___healthy": "Plant is healthy. Keep soil moist and avoid waterlogging.",
-    "Potato___Early_blight": "Remove old debris, avoid overhead watering, apply chlorothalonil or mancozeb fungicides.",
-    "Potato___Late_blight": "Destroy infected plants, avoid overhead irrigation, apply metalaxyl or chlorothalonil.",
-    "Potato___healthy": "Crop is healthy. Maintain well-drained soil and good spacing.",
-    "Raspberry___healthy": "Plant is healthy. Maintain mulch, pruning, and good irrigation.",
-    "Soybean___healthy": "Crop is healthy. Follow proper fertilization and spacing.",
-    "Squash___Powdery_mildew": "Increase airflow, avoid excess nitrogen, apply sulfur or potassium bicarbonate sprays.",
-    "Strawberry___Leaf_scorch": "Remove infected leaves, improve airflow, avoid water on leaves, apply copper fungicides.",
-    "Strawberry___healthy": "Plant is healthy. Use mulch and maintain proper irrigation.",
-    "Tomato___Bacterial_spot": "Use certified seeds, avoid wet leaves, apply copper fungicides, rotate crops yearly.",
-    "Tomato___Early_blight": "Remove old debris, mulch soil, apply chlorothalonil or mancozeb, avoid water on leaves.",
-    "Tomato___Late_blight": "Remove infected plants, avoid overhead watering, apply metalaxyl-based fungicides.",
-    "Tomato___Leaf_Mold": "Increase airflow, reduce humidity, apply copper or chlorothalonil sprays.",
-    "Tomato___Septoria_leaf_spot": "Remove infected leaves, mulch soil, apply fungicides like chlorothalonil.",
-    "Tomato___Spider_mites Two-spotted_spider_mite": "Spray water to dislodge mites, use insecticidal soap, avoid drought stress.",
-    "Tomato___Target_Spot": "Remove infected leaves, apply copper fungicides, improve leaf ventilation.",
-    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": "Remove infected plants, control whiteflies, use resistant varieties.",
-    "Tomato___Tomato_mosaic_virus": "Remove infected plants, disinfect tools, avoid touching plants after tobacco use.",
-    "Tomato___healthy": "Plant is healthy. Maintain watering, pruning, and fertilizing."
+    'Bacterial Leaf Blight': 'Use disease-free seeds, maintain proper spacing. Spray **Copper oxychloride 25g + Urea '
+                             '20g** per 16L water. Repeat every 10-15 days if needed.',
+    'Brown Spot': 'Apply **Mancozeb 30g** per 16L water. Ensure proper Zinc Sulfate 15g application to improve '
+                  'resistance. Remove crop residues.',
+    'Healthy Rice Leaf': 'No treatment needed. Continue normal practices: proper spacing, balanced fertilizer, '
+                         'regular monitoring.',
+    'Leaf Blast': 'Use resistant varieties. Spray **Tricyclazole 10g + Urea 20g** per 16L water. Repeat every 10 days '
+                  'during high humidity.',
+    'Leaf Scald': 'Use resistant varieties. Spray **Carbendazim 10g + Urea 15g** per 16L water. Maintain good water '
+                  'management and spacing.',
+    'Narrow Brown Leaf Spot': 'Spray **Carbendazim 10g or Mancozeb 30g** per 16L water. Improve drainage and remove '
+                              'infected debris.',
+    'Rice Hispa': 'Use resistant varieties. Spray **Neem oil 50ml or Imidacloprid 4ml** per 16L water. Manage weeds '
+                  'and alternate insecticide use to prevent resistance.',
+    'Sheath Blight': 'Maintain proper spacing. Spray **Validamycin 15g + Urea 20g** per 16L water. Avoid excessive '
+                     'nitrogen application. '
 }
