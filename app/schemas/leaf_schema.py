@@ -7,7 +7,8 @@ from typing import List, Optional
 class PredictionItem(BaseModel):
     species: Optional[str] = None
     confidence: Optional[float] = None
-    recommendation: Optional[str] = None
+    recommendation: Optional[dict] = None
+    heatmap_image: Optional[str] = None
     predict: bool
 
 
