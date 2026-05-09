@@ -17,9 +17,9 @@ def predict_disease(image) -> dict[str, bool] | PredictionItem:
     confidence = float(prediction[0][result_index])
     recommendation = solution(model_prediction)
 
-    if confidence <= 0.5:
-        return {"predict": False}
+    is_predict = confidence > 0.5
         
+
     model = load_model_once()
     try:
         heatmap = get_gradcam_heatmap(input_arr, model, pred_index=result_index)
@@ -33,7 +33,7 @@ def predict_disease(image) -> dict[str, bool] | PredictionItem:
         confidence=confidence,
         recommendation=recommendation,
         heatmap_image=heatmap_image,
-        predict=True
+        predict=is_predict
     )
 
 
