@@ -31,10 +31,9 @@ class_names = [
 #                      'nitrogen application. '
 # }
 
-recommendations = {
 
+recommendations = {
     'Bacterial Leaf Blight': {
-        "intro": "A serious bacterial disease in rice that spreads rapidly in warm and wet conditions, causing yellowing and drying of leaves.",
         "organic": [
             "Use disease-free certified seeds",
             "Apply compost or well-decomposed organic manure",
@@ -42,7 +41,7 @@ recommendations = {
         ],
         "chemical": [
             "Copper oxychloride 25g per 16L water",
-            "Streptocycline spray as per guidelines",
+            "Streptocycline (antibiotic) spray as per guidelines",
             "Combine with Urea 20g for better absorption"
         ],
         "physical": [
@@ -51,46 +50,44 @@ recommendations = {
             "Maintain proper plant spacing"
         ],
         "guidelines": [
-            "Repeat spray every 10–15 days if needed",
-            "Avoid working in wet fields",
+            "Repeat spray every 10–15 days if infection persists",
+            "Avoid working in wet fields to prevent spread",
             "Monitor early symptoms on leaf edges"
         ]
     },
 
     'Brown Spot': {
-        "intro": "A common fungal disease in rice caused by nutrient deficiency or stress, leading to brown lesions on leaves.",
         "organic": [
             "Apply well-rotted compost",
             "Use balanced organic fertilization",
-            "Remove infected residues after harvest"
+            "Remove infected plant residues after harvest"
         ],
         "chemical": [
             "Mancozeb 30g per 16L water",
-            "Zinc Sulfate 15g application",
-            "Carbendazim spray for severe infection"
+            "Zinc Sulfate 15g to improve plant resistance",
+            "Carbendazim spray for severe cases"
         ],
         "physical": [
             "Improve soil drainage",
             "Avoid overcrowding of plants",
-            "Remove infected debris"
+            "Burn or remove infected debris"
         ],
         "guidelines": [
-            "Apply balanced fertilizer",
-            "Monitor after rainfall",
-            "Spray early when spots appear"
+            "Apply fertilizer in balanced doses",
+            "Monitor field after rainfall",
+            "Spray early when first spots appear"
         ]
     },
 
     'Healthy Rice Leaf': {
-        "intro": "Indicates a healthy rice plant with no disease symptoms and proper growth conditions.",
         "organic": [
             "Maintain compost-based soil fertility",
             "Use crop rotation practices",
-            "Apply green manure"
+            "Apply green manure if available"
         ],
         "chemical": [],
         "physical": [
-            "Maintain proper spacing",
+            "Maintain proper spacing for airflow",
             "Regular field inspection",
             "Avoid water stagnation"
         ],
@@ -102,10 +99,9 @@ recommendations = {
     },
 
     'Leaf Blast': {
-        "intro": "A highly destructive fungal disease that spreads quickly in humid conditions and can significantly reduce yield.",
         "organic": [
             "Use resistant rice varieties",
-            "Apply neem-based sprays",
+            "Apply neem-based organic sprays",
             "Maintain field hygiene"
         ],
         "chemical": [
@@ -119,42 +115,40 @@ recommendations = {
             "Remove infected leaves immediately"
         ],
         "guidelines": [
-            "Spray every 10 days in humidity",
-            "Avoid excessive nitrogen fertilizer",
+            "Spray every 10 days during humidity",
+            "Avoid excessive nitrogen fertilizers",
             "Monitor during rainy season"
         ]
     },
 
     'Leaf scald': {
-        "intro": "A fungal disease that appears under high humidity, causing scald-like damage to rice leaves.",
         "organic": [
             "Apply compost-rich soil amendments",
             "Use resistant varieties",
-            "Maintain proper water balance"
+            "Maintain water balance in field"
         ],
         "chemical": [
             "Carbendazim 10g per 16L water",
             "Urea 15g mixed spray",
-            "Mancozeb for prevention"
+            "Mancozeb for preventive control"
         ],
         "physical": [
-            "Improve spacing",
-            "Avoid stagnant water",
+            "Improve spacing between plants",
+            "Avoid stagnant water conditions",
             "Remove infected leaves"
         ],
         "guidelines": [
-            "Monitor during high humidity",
+            "Monitor during high humidity periods",
             "Avoid over-irrigation",
-            "Apply preventive sprays early"
+            "Apply preventive spray early"
         ]
     },
 
     'Narrow Brown Leaf Spot': {
-        "intro": "A fungal disease seen in stressed rice plants, producing narrow brown streaks along the leaves.",
         "organic": [
             "Use compost-enriched soil",
             "Remove infected debris",
-            "Practice crop rotation"
+            "Use crop rotation practices"
         ],
         "chemical": [
             "Carbendazim 10g per 16L water",
@@ -162,19 +156,18 @@ recommendations = {
             "Propiconazole for severe cases"
         ],
         "physical": [
-            "Improve drainage",
-            "Avoid overcrowding",
-            "Remove affected leaves"
+            "Improve field drainage",
+            "Avoid plant overcrowding",
+            "Remove affected leaves quickly"
         ],
         "guidelines": [
-            "Monitor regularly",
-            "Detect early symptoms",
+            "Regular field monitoring",
+            "Early detection and treatment",
             "Maintain balanced fertilization"
         ]
     },
 
     'Rice Hispa': {
-        "intro": "An insect pest that feeds on rice leaves, causing scraping damage and reducing plant strength.",
         "organic": [
             "Use neem oil sprays",
             "Encourage natural predators",
@@ -186,21 +179,20 @@ recommendations = {
             "Chlorpyrifos for severe infestation"
         ],
         "physical": [
-            "Manual removal of insects",
+            "Manual removal of infected leaves",
             "Weed control",
             "Destroy heavily infested plants"
         ],
         "guidelines": [
-            "Rotate insecticides",
-            "Monitor early damage",
-            "Treat at early infestation stage"
+            "Rotate insecticides to avoid resistance",
+            "Monitor early leaf damage",
+            "Apply treatments at early infestation stage"
         ]
     },
 
     'Sheath Blight': {
-        "intro": "A fungal disease affecting the leaf sheath, spreading rapidly in dense and humid rice fields.",
         "organic": [
-            "Apply organic compost",
+            "Apply organic compost regularly",
             "Use resistant varieties",
             "Maintain proper spacing"
         ],
@@ -210,16 +202,14 @@ recommendations = {
             "Hexaconazole for severe infection"
         ],
         "physical": [
-            "Avoid excessive nitrogen",
+            "Avoid excessive nitrogen fertilizer",
             "Improve air circulation",
-            "Remove infected parts"
+            "Remove infected plant parts"
         ],
         "guidelines": [
             "Monitor humidity levels",
-            "Avoid dense canopy",
-            "Apply preventive treatment early"
+            "Avoid dense canopy formation",
+            "Apply preventive spray early"
         ]
     }
 }
-
-
