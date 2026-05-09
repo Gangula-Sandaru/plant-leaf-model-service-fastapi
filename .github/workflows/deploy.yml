@@ -12,12 +12,16 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v3
+        with:
+          fetch-depth: 0   # full history, not shallow
+          lfs: true        # enable Git LFS
 
-      - name: Push to HuggingFace
+      - name: Setup Git
         run: |
           git config --global user.email "github-actions@github.com"
           git config --global user.name "github-actions"
 
+      - name: Push to HuggingFace
+        run: |
           git remote add hf https://username:${{ secrets.HF_TOKEN }}@huggingface.co/spaces/gangulasandaru/plant-leaf-api
-
           git push hf main --force
