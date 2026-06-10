@@ -12,6 +12,7 @@ class PredictionItem(BaseModel):
     heatmap_image: Optional[str] = None
 
     predict: bool
+    message: Optional[str] = None
 
 
 class PredictionResponse(BaseModel):
