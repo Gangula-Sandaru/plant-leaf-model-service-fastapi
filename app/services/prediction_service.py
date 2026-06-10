@@ -1,6 +1,6 @@
 from typing import Dict
 import numpy as np
-from ..models.plant_model import load_model_once, data_preprocessing
+from ..models.plant_model import load_model_once, data_preprocessing, load_detector_once, detector_data_preprocessing
 from ..schemas.leaf_schema import PredictionItem
 from ..utils.helpers import class_names, recommendations
 from ..utils.gradcam import get_gradcam_heatmap, create_gradcam_image_base64
@@ -8,6 +8,17 @@ from ..utils.gradcam import get_gradcam_heatmap, create_gradcam_image_base64
 
 def predict_disease(image) -> dict[str, bool] | PredictionItem:
     img_bytes = image.file.read()
+
+    # Check if the image is a rice leaf
+    detector_input = detector_data_preprocessing(img_bytes)
+    detector_prediction = load_detector_once().predict(detector_input)
+    detector_prob = float(detector_prediction[0][0])
+
+    if detector_prob < 0.5:
+        return PredictionItem(
+            predict=False,
+            message="this is not a rice leaf upload rice leaf"
+        )
 
     input_arr = data_preprocessing(img_bytes)
     prediction = load_model_once().predict(input_arr)
